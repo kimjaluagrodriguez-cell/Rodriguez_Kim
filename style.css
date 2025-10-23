@@ -1,0 +1,367 @@
+*{
+    html, body {
+    height: 70vh; 
+    overflow-x: hidden;
+}
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #266CA9;
+    font-family: 'Vina Sans', sans-serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 10px;
+    
+}
+
+.navbar{
+    padding: 30px;
+    grid-column: 1/11;
+    background-color: #0F2573;
+
+    #menu{
+        display: none;
+    }
+
+    ul{
+        list-style-type: none;
+        font-family: 'Vollkorn SC', sans-serif;
+        display: flex;
+        float: right;
+        font-size: 30px;
+    }
+
+    #logo{
+        padding: 0px 0px 0px 60px;
+        font-size: 35px;
+        float: left;
+        transition: ease-in-out 0.5s;
+        font-family: 'Aboreto', sans-serif;
+    }
+
+    li{
+        padding-inline: 50px;
+    };
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+.img-section{
+    grid-column: 1/4;
+    padding: 60px 0px 45px 120px;
+    text-align: center;
+    img{
+        width: 120%;
+        border-radius: 50%;
+        transition: ease-in-out 0.8s;
+    }
+     img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.1);
+        cursor: pointer; 
+}
+}
+.text-section{
+    grid-column: 4/11;
+    padding: 150px 0px 45px 260px;
+    color: white;
+
+    ul{
+        list-style-type: none;
+        font-size: 35px;
+    }
+
+    li:nth-child(4){
+        font-family: 'Vollkorn', serif; 
+        padding: 80px 0px 0px 0px;
+    }
+}
+
+.footer{
+    grid-column: 1/11;
+    background-color: #0F2573;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Vollkorn SC', sans-serif;
+    font-size: 15px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+@media screen and (max-width: 1200px){
+    
+    .navbar{
+        ul{
+            font-size: 25px;
+        }
+
+        li{
+            padding-inline: 20px;
+        }
+
+        #logo{
+            font-size: 35px;
+        }
+    }
+
+    .img-section{
+    padding: 80px 0px 0px 50px;
+    img{
+        width: 110%;
+    }
+    }
+
+    .text-section{
+        padding: 120px 0px 0px 150px;
+        ul{
+            font-size: 30px;
+        }
+    }
+}
+
+@media screen and (max-width: 1000px){
+    
+    .navbar{
+        ul{
+            font-size: 25px;
+        }
+
+        li{
+            padding-inline: 13px;
+        }
+
+        #logo{
+            font-size: 32px;
+        }
+    }
+
+    .img-section{
+    padding: 100px 0px 0px 50px;
+    img{
+        width: 100%;
+    }
+    }
+
+    .text-section{
+        padding: 120px 0px 0px 100px;
+        ul{
+            font-size: 30px;
+        }
+    }
+}
+
+@media screen and (max-width: 900px){
+    
+    .navbar{
+        ul{
+            font-size: 23px;
+        }
+
+        li{
+            padding-inline: 10px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 20px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    padding: 110px 0px 0px 50px;
+    img{
+        width: 110%;
+    }
+    }
+
+    .text-section{
+        padding: 120px 0px 0px 80px;
+        ul{
+            font-size: 25px;
+        }
+    }
+
+    .footer{
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 760px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 10px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img{
+        width: 30%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 5px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 28px;
+        }
+    }
+}
+
+@media screen and (max-width: 550px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 10px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img{
+        width: 40%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 10px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 22px;
+        }
+    }
+}
+
+@media screen and (max-width: 450px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px;
+            font-size: 25px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img{
+        width: 50%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 10px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 21px;
+        }
+    }
+
+    .footer{
+        font-size: 12px
+    }
+}
+
+@media screen and (max-width: 380px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px;
+            font-size: 22px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 20px 0px 0px 0px;
+    img{
+        width: 50%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 50px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 17px;
+        }
+    }
+
+    .footer{
+        font-size: 10px
+    }
+}
